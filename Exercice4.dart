@@ -28,3 +28,14 @@ class Film extends Media {
     print("Ceci est un Film : $titre, durée : $dureeMinutes minutes.");
   }
 }
+
+void main() {
+  List<Media> catalogue = [
+    Livre("Nabo", "HiMRA"),
+    Film("Top Boy", 148),
+  ];
+
+  for (var m in catalogue) {
+    m.afficherType();
+  }
+}

@@ -30,3 +30,14 @@ class Rectangle extends Forme {
     return longueur * largeur;
   }
 }
+
+void main() {
+  var c = Cercle(5);
+  var r = Rectangle(4, 6);
+
+  c.afficherMessage();
+  print("Aire du cercle : ${c.calculerAire().toStringAsFixed(2)}");
+
+  r.afficherMessage();
+  print("Aire du rectangle : ${r.calculerAire().toStringAsFixed(2)}");
+}

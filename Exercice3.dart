@@ -15,3 +15,10 @@ class Compte {
     }
   }
 }
+
+
+void main() {
+  var compte = Compte('001267l');
+  compte.depot(150.75);
+  print('Solde du compte : ${compte.solde}');
+}

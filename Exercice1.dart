@@ -12,6 +12,15 @@ class Couleur {
       }
 }
 
+void main() {
+  var c1 = Couleur.rouge();
+  var c2 = Couleur.vert();
+  var c3 = Couleur.bleu();
+
+  c1.afficherCouleur();
+  c2.afficherCouleur();
+  c3.afficherCouleur();
+}
 
 
 

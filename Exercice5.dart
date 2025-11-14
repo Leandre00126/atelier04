@@ -41,3 +41,4 @@ void main() {
   r.afficherMessage();
   print("Aire du rectangle : ${r.calculerAire().toStringAsFixed(2)}");
 }
+

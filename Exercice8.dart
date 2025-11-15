@@ -11,6 +11,8 @@ class Livre {
   }
 }
 
+int get pages => _pages;
+
  void afficherInfos() {
     print("Titre : $titre, Auteur : $auteur, Pages : $pages");
   }
@@ -18,6 +20,8 @@ class Livre {
     static void afficherTotalLivres() {
     print("Nombre total de livres créés : $totalLivres");
   }
+
+  
 
 
   void main() {
